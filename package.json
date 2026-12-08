@@ -1,0 +1,15 @@
+{
+  "name": "@skypro-web-developer/backend-02-template",
+  "version": "1.0.0",
+  "description": "Домашнее задание: HTTP-сервер на Node.js",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "author": "",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
